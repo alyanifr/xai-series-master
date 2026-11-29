@@ -1,0 +1,4 @@
+,file,label,pred,p_pred,idx,correct
+A,image(68).jpg,glioma_tumor,glioma_tumor,0.99999976,59,True
+B,image(48).jpg,glioma_tumor,meningioma_tumor,0.9996081,40,False
+C,image(3).jpg,meningioma_tumor,no_tumor,0.99649626,120,False
